@@ -10,11 +10,11 @@ For example purposes, the Recommendations.csv are drawn from [my LinkedIn profil
     $ python3 -m venv </path/to/new/virtual/environment>
     $ source </path/to/new/virtual/environment>/bin/activate
     $ pip3 install -k requirements.txt
-    $ ./top3.py
+    $ ./top3
   
 The output is the following:
 
     ['technical', 'creative', 'excellent']
 
 Note: If you see requests to download nltk data, follow the instuctions and
-then run top3.py again.
+then run top3 again.
