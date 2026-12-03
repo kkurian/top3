@@ -1,0 +1,3 @@
+#!/usr/bin/env python
+import os, runpy
+runpy.run_path(os.path.join(os.path.dirname(os.path.realpath(__file__)), "top3.py"), run_name="__main__")
